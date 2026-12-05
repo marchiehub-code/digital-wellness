@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" font-family="Arial, sans-serif" text-anchor="middle">
+  <rect width="600" height="300" fill="#e6f2ef"/>
+  <path d="M300 70V240M240 240H360M130 90H470" stroke="#0d453e" stroke-width="8" fill="none"/>
+  <path d="M130 90L80 170M130 90L180 170M470 90L420 170M470 90L520 170" stroke="#0d453e" stroke-width="3"/>
+  <path d="M70 170H190Q130 220 70 170ZM410 170H530Q470 220 410 170Z" fill="#f2b84b"/>
+  <circle cx="300" cy="80" r="14" fill="#f2b84b"/>
+  <g font-size="22" fill="#0d453e">
+    <text x="130" y="240" font-weight="bold">Online</text>
+    <text x="130" y="268" font-size="16">Study, chat, play</text>
+    <text x="470" y="240" font-weight="bold">Offline</text>
+    <text x="470" y="268" font-size="16">Sleep, move, connect</text>
+  </g>
+</svg>
