@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" font-family="Arial, sans-serif" text-anchor="middle">
+  <rect width="600" height="220" fill="#e6f2ef"/>
+  <g fill="#14665c"><circle cx="110" cy="110" r="80"/><circle cx="300" cy="110" r="80"/><circle cx="490" cy="110" r="80"/></g>
+  <g fill="#ffffff" font-size="20">
+    <g font-size="52" font-weight="bold"><text x="110" y="112">20</text><text x="300" y="112">20</text><text x="490" y="112">20</text></g>
+    <text x="110" y="145">minutes</text><text x="300" y="145">feet</text><text x="490" y="145">seconds</text>
+  </g>
+</svg>
